@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "XMediatorTappx", targets: ["XMediatorTappxTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", exact: "4.2.15"),
+        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", exact: "4.2.16"),
         .package(url: "https://github.com/x3mads/xmediator-swift-package.git", .upToNextMajor(from: "1.163.0")),
     ],
     targets: [
@@ -20,14 +20,12 @@ let package = Package(
                 .product(name: "TappxSDK", package: "TappxSDK-swift-package-manager"),
             ],
             path: "XMediatorTappxTarget",
-            linkerSettings: [
-                .linkedFramework("AdSupport"),
-            ]
+            linkerSettings: []
         ),
         .binaryTarget(
             name: "XMediatorTappx",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorTappx/XMediatorTappx-4.2.15.0.zip",
-            checksum: "7d44df39ab92a2ae1e97e719e5341a1c2f9e74e9fe4af2d6bd7668323455ebd4"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorTappx/XMediatorTappx-4.2.16.0.zip",
+            checksum: "ae114993b43b092d6cd4958fba6b3e176dc91939fdfb0385d5ca241cadc0b40d"
         ),
     ]
 )
